@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title th:text="${name} + ' | Developer Portfolio'">
+        Developer Portfolio
+    </title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+            YOEURN OUN<span class="text-primary">.DEV</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto gap-lg-3">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item">
+                    <a class="btn btn-primary px-4" href="#contact">Contact Me</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+                <p class="text-primary fw-semibold mb-3">
+                    <i class="bi bi-code-slash"></i>
+                    HELLO, I'M A SOFTWARE ENGINEER
+                </p>
+
+                <h1 class="hero-title">
+                    Hi, I'm <span class="text-primary" th:text="${name}">
+                        Yoeurn Oun
+                    </span>
+                </h1>
+
+                <h2 class="hero-subtitle" th:text="${position}">
+                    Java & Core Banking Developer
+                </h2>
+
+                <p class="hero-description" th:text="${description}">
+                    Software developer passionate about technology.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#projects" class="btn btn-primary btn-lg">
+                        View My Work
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-primary btn-lg">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="social-links mt-4">
+                    <a href="https://github.com/yoeurnoun" target="_blank"
+                       rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yoeurn-oun-07787a295" target="_blank"
+                       rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="mailto:yoeurnsomoun@gmail.com"
+                       aria-label="Email">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                <div class="profile-wrapper">
+                    <img th:src="@{/images/profile.jpg}"
+                         alt="Yoeurn Oun profile photo"
+                         class="profile-image"
+                         onerror="this.style.display='none';
+                         this.nextElementSibling.style.display='flex';">
+
+                    <div class="profile-placeholder">
+                        YO
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="section-heading">
+            <span>INTRODUCTION</span>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <p class="section-description">
+                    I am a software developer with around four years
+                    of experience in Core Banking Development and
+                    Application Support.
+                </p>
+
+                <p class="section-description">
+                    My professional experience includes working with
+                    Temenos T24, Java, jBASE, PostgreSQL, business
+                    analysis, system troubleshooting, and coordination
+                    with business teams and software vendors.
+                </p>
+
+                <p class="section-description">
+                    I enjoy learning new technologies, improving
+                    banking systems, and developing reliable software
+                    solutions that support business operations.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section-padding bg-light">
+    <div class="container">
+        <div class="section-heading">
+            <span>MY EXPERTISE</span>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-code-square"></i>
+                    <h5>Backend Development</h5>
+                    <p>Java, Spring Boot, jBASE, REST APIs</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-bank"></i>
+                    <h5>Core Banking</h5>
+                    <p>Temenos T24 R25, TAFJ, OFS, Enquiry</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-database"></i>
+                    <h5>Database</h5>
+                    <p>PostgreSQL, Oracle, SQL</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-window"></i>
+                    <h5>Frontend</h5>
+                    <p>HTML, CSS, JavaScript, Bootstrap, Thymeleaf</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-tools"></i>
+                    <h5>Tools & Platforms</h5>
+                    <p>IntelliJ IDEA, Git, Linux, JBoss</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <i class="bi bi-people"></i>
+                    <h5>Business & Support</h5>
+                    <p>Business Analysis, BRD, Troubleshooting, RCA</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section-padding">
+    <div class="container">
+        <div class="section-heading">
+            <span>MY JOURNEY</span>
+            <h2>Professional Experience</h2>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-dot"></div>
+            <h5>Senior Core Banking Development & Support</h5>
+            <h6>Amret Microfinance Institution| 2025 - Present</h6>
+            <p class="text-muted">Core Banking Development</p>
+            <ul>
+                <li>Analyze and resolve loan and deposit system issues.</li>
+                <li>Work with business teams to clarify BRDs.</li>
+                <li>Coordinate with vendors to investigate root causes.</li>
+                <li>Support core banking enhancements and implementation.</li>
+                <li>Configure and support key banking modules, focusing on AA (Arrangement
+                    Architecture) logic.</li>
+                <li>Build automation test scripts using Katalon Studio to ensure system accuracy and
+                    regression safety.</li>
+                <li>Draft technical documentation, including "As-Is" and "To-Be" process workflows and test
+                    case scenarios for business verification.</li>
+                <li>Prepare, package, and execute core banking source code deployments into production
+                    environments.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-dot"></div>
+            <h5>Software Engineer</h5>
+            <h6>Mobile C&C Cambodia(Solution Company) | 2022-2025</h6>
+            <p class="text-muted">Onsite at PPCBank</p>
+            <ul>
+                <li>API & Backend Engineering</li>
+                <li>Maintain and support core banking applications.</li>
+                <li>Develop using Java and XFrame Korea Framework.</li>
+                <li>Work with PostgreSQL databases.</li>
+                <li>Support business analysis and system troubleshooting.</li>
+                <li>Module Maintenance:Deposit, Loan, Channel,
+                    Borrowing, Customer, and Common modules.</li>
+                <li>CI/CD & Version Control:Managed code versioning with Git/SVN and deployed updates
+                    via Jenkins automation pipelines.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section-padding bg-light">
+    <div class="container">
+        <div class="section-heading">
+            <span>WHAT I'VE BUILT</span>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                    <h5>Practice Project | Personal Expense Management</h5>
+                    <p>
+                        A web application for recording daily expenses,
+                        managing transactions, and tracking spending.
+                    </p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                    <h5>Practice Project | Customer Management</h5>
+                    <p>
+                        A backend customer management rest full API with myBatis & PostgreSQL
+                    </p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="bi bi-bank"></i>
+                    </div>
+                    <h5>Core Banking Development</h5>
+                    <p>
+                        Professional experience supporting core banking
+                        enhancements, troubleshooting, and integration.
+                    </p>
+                    <div class="project-tags">
+                        <span>Temenos T24</span>
+                        <span>Java</span>
+                        <span>jBASE</span>
+                        <span>AA (Arrangement
+                    Architecture)</span>
+                        <span>Oracle Database</span>
+                        <span>SQL Server</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section-padding">
+    <div class="container">
+        <div class="section-heading">
+            <span>ACADEMIC BACKGROUND</span>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+            <i class="bi bi-mortarboard"></i>
+            <div>
+                <h5>Bachelor's Degree | Computer Information Technology</h5>
+                <p>Cambodian Mekong University</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-padding bg-light">
+    <div class="container text-center">
+        <div class="section-heading">
+            <span>GET IN TOUCH</span>
+            <h2>Let's Work Together</h2>
+        </div>
+
+        <p class="section-description">
+            I'm always interested in discussing software development,
+            core banking technology, and new opportunities.
+        </p>
+
+        <a href="mailto:yoeurnsomoun@gmail.com"
+           class="btn btn-primary btn-lg mt-3">
+            <i class="bi bi-envelope"></i>
+            Send Me an Email
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container text-center">
+        <p class="mb-0">
+            © 2026 Yoeurn Oun. All Rights Reserved.
+        </p>
+        <small>Designed & Developed with Spring Boot</small>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>

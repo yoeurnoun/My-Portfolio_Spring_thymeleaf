@@ -1,0 +1,281 @@
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --background: #ffffff;
+    --light-bg: #f8fafc;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-dark);
+    background: var(--background);
+    line-height: 1.7;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.hero-section {
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    padding: 130px 0 80px;
+}
+
+.hero-title {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--text-muted);
+    font-size: 17px;
+    max-width: 580px;
+}
+
+.profile-wrapper {
+    width: 340px;
+    height: 340px;
+    max-width: 100%;
+    margin: auto;
+    padding: 10px;
+    border: 5px solid #dbeafe;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #eff6ff;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-placeholder {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: var(--primary);
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.social-links {
+    display: flex;
+    gap: 22px;
+}
+
+.social-links a {
+    color: var(--text-dark);
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.section-description {
+    color: var(--text-muted);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.skill-card,
+.project-card,
+.experience-card,
+.education-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: #93c5fd;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+.skill-card > i,
+.project-icon i,
+.education-card > i {
+    font-size: 34px;
+    color: var(--primary);
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+.skill-card h5,
+.project-card h5,
+.experience-card h5 {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.skill-card p,
+.project-card p {
+    color: var(--text-muted);
+    margin-bottom: 0;
+}
+
+.experience-card {
+    height: auto;
+    margin-bottom: 25px;
+    position: relative;
+    border-left: 4px solid var(--primary);
+}
+
+.experience-card h6 {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.experience-card li {
+    margin-bottom: 8px;
+    color: var(--text-muted);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.project-tags span {
+    background: #eff6ff;
+    color: var(--primary-dark);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.education-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+}
+
+.education-card i {
+    margin: 0;
+}
+
+.education-card h5 {
+    font-weight: 700;
+}
+
+.education-card p {
+    margin: 0;
+    color: var(--text-muted);
+}
+
+.footer {
+    background: #0f172a;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer small {
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        padding-top: 120px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .profile-wrapper {
+        width: 260px;
+        height: 260px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+}
